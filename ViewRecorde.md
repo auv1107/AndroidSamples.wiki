@@ -1,5 +1,3 @@
-# ViewRecorder
-
 一个应用内录制 View 动图的项目。
 
 
